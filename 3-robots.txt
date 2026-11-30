@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ibraheemtaher88-source.github.io/sitemap.xml
